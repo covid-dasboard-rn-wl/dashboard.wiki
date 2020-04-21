@@ -3,6 +3,12 @@ Today, for the first time as partners, we collaborated to create the GitHub Orga
 
 On the repository, you are able to find this in the COVID-19 test folder. There are 4 files that may include the leaflet, HTML, JS, and python file. In all, we are looking forward to working together to create the COVID-19 dashboard.
 
+# How
+The main steps in which we created our introductory COVID-19 mapping program using leaflet from a coding standpoint were heavily reliant on the teacher's tutorial that really exposed us to using different coding languages to make an interactive map. We specifically used HTML, CSS, JS, and Python collaboratively. Specifically, the steps were to:
+1. Download Mr. Hoel's COVID-19 Folder which involved data and raw code. It included a .csv document, a python document, and the actual index.html webpage file that will be what is communicated to the browser.
+2. Next, we used terminal to create a leaf.txt file using a Python file
+3. By copying all leaflet code in the .txt file and placing that into the <script> tag into the index.html, file, you are now able to accurately create an extensive amount of data bubbles on your leaflet map.
+4. Finally, by creating the organization, adding your partner, and by creating a repository, you can add a github hosted version of this COVID-19 dashboard onto your Github organization.
 
 
 # Resources
