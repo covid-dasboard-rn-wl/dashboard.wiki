@@ -7,9 +7,9 @@ This session was very helpful as it is crucial that everyone knows how to use th
 # How
 
 The new skill that we learned in the form of adding images to a Wiki simply follows this process which was taught in a tutorial.
-1. Take a screenshot or gather the image that you would like to publish onto your Wiki onto your desktop nad rename it to an easily accessible name.
+1. Take a screenshot or gather the image that you would like to publish onto your Wiki onto your desktop and rename it to an easily accessible name.
 2. Create a new folder in your repository titled "images" and drop the image file into this folder.
-3. To publish onto your Wiki, you must select the image option when editing the page and paste the URL of your repository with 2 backslashes referencing your images folder and your image name. As your image exists in the repository the GitHub Wiki will be able to find it with the image's URL.
+3. To publish onto your Wiki, you must select the image option when editing the page and paste the URL of your repository with 2 backslashes referencing your images folder and your image name. As your image exists in the repository, the GitHub Wiki will be able to find it with the image's URL.
 
 # Final Product
 
