@@ -2,7 +2,7 @@
 
 Today was our first milestone (MS-1) known as milestone British Columbia. Since most of the milestone was completed a couple of days ago, today our task was to make minor changes to the data map displayed using a leaflet mapping library. We specifically experimented with changing the data bubbles to display deaths instead of recoveries. In our final product, it is crucial we know and are able to demonstrate how to communicate more than 1 type of data to the audience. In this case, we tried to show deaths instead of recoveries. Given that there are fewer deaths than recoveries, it was also able to minimize the size of each bubble to ensure our map is cleaner and less crowded with red bubbles that would make it hard for the user to navigate throughout the map on the dashboard.
 
-This task involved minimal troubleshooting as it was quite straight forward using Mr. Hoel's lesson.
+This task involved minimal troubleshooting as it was quite straight forward using Mr. Hoel's lesson. Also important to note is that using data relating to deaths unexpectedly allowed the map to display data from different Canadian provinces and different American counties and states.
 
 # How
 
@@ -12,7 +12,7 @@ This task involved minimal troubleshooting as it was quite straight forward usin
 
 # Final Product
 
-
+![]( https://covid-dasboard-rn-wl.github.io/dashboard/images/deaths.png)
 
 # Resources
 
