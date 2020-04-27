@@ -8,7 +8,7 @@ This task involved minimal troubleshooting as it was quite straight forward usin
 
 1. First, you must change the convert.py file and change code in the main function to 'deaths' instead of 'recovery.'
 2. Then, you must use terminal again to assist in using python to convert the .csv data file to a leaflet file that is usable on the dashboard.
-3. Finally, on the index.html file, I changed the title of dashboard to 'deaths' instead of recoveries and I replaced the leaflet data section of the code with the updated code from the new leaf.txt file.
+3. Finally, on the index.html file, I changed the title of the dashboard to 'deaths' instead of recoveries and I replaced the leaflet data section of the code with the updated code from the new leaf.txt file.
 
 # Final Product
 
@@ -16,4 +16,4 @@ This task involved minimal troubleshooting as it was quite straight forward usin
 
 # Resources
 
-Again, only Gameof5 and Mr. Hoel's in class lesson was the only resource used here.
+Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here.
