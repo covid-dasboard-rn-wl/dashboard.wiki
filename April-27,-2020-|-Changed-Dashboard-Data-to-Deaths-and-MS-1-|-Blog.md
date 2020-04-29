@@ -16,4 +16,4 @@ This task involved minimal troubleshooting as it was quite straight forward usin
 
 # Time and Resources
 
-Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here.
+Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here. In all, this task took around 30 minutes to complete as no new code was really added since only adjustments were made.
