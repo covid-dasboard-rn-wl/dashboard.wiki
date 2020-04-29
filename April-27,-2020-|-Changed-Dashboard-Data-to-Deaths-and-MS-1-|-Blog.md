@@ -14,6 +14,6 @@ This task involved minimal troubleshooting as it was quite straight forward usin
 
 ![]( https://covid-dasboard-rn-wl.github.io/dashboard/images/deaths.png)
 
-# Resources
+# Time and Resources
 
 Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here.
