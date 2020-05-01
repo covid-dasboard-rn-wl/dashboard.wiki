@@ -17,4 +17,4 @@ Today was a solo work period where we made fixes to our code and data in order t
 
 Here, Mr. Hoel's recent videos on how to get updated data files onto our dashboard were extremely helpful and useful.
 
-
+### Main Contributor: William
