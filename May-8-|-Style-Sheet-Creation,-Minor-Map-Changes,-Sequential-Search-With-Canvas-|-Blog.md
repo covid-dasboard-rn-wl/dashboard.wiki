@@ -28,11 +28,10 @@ This first code segment will show you how to create an entry bar, an empty canva
 
 This next code segment will show you how to print data using a sequential search that goes through a JSON file on an "onclick" event from a button
 
-`<h4 id="results"></h4>
-function goSearch() { 
+
+`function goSearch() { 
         var myinput = document.getElementById("mysearch").value;
         var resultsdiv = document.getElementById("results");
-
         for (country=0; country < data.length; country++) {
             if (myinput == data[country].Combined_Key) {
                 document.getElementById("results").innerHTML = "In " + data[country].Admin2 + ", there are " + 
