@@ -22,8 +22,33 @@ Today's task took about an hour. It was a little challenging at times as I neede
 
 # Code Segments
 
-`bhbbhbh`
+This first code segment will show you how to create an entry bar, an empty canvas, and a button located next to each other.
+`<input type="text" id="mysearch"><button onclick="goSearch()" id="btn">submit</button>
+        <canvas id="mycanvas" width="600" height="110" style="border:0.5px solid darkgray; padding-left: 15px;"></canvas>`
 
+This next code segment will show you how to manipulate an innerHTML of an element using a sequential search that goes through data of an onclick event from a button
+`<h4 id="results"></h4>
+function goSearch() {
+        var myinput = document.getElementById("mysearch").value;
+        var resultsdiv = document.getElementById("results");
+        var newstring = ""
+        
+        var c = document.getElementById("mycanvas");
+        var ctx = c.getContext('2d');
+        
+        for (country=0; country < data.length; country++) {
+            if (myinput == data[country].Combined_Key) {
+            document.getElementById("results").innerHTML = "In " + data[country].Admin2 + ", there are " + 
+            data[country].Recovered + " people recovered from COVID-19.";
+                break; 
+            } } } `
 
+This final segment shows how to use data from the JSON file to draw a rectangle on a canvas.
+`ctx.clearRect(0,0,1000,200);
+                ctx.fillStyle = "red";
+                ctx.fillRect(10,25, data[country]["Recovered"],50);
+                ctx.fillStyle = "black";
+                ctx.font = "15pt Times";
+                ctx.fillText(data[country]['Province_State'], 20,58);`
 
 ### Main Contributor: Rahul
