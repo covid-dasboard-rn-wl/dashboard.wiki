@@ -14,4 +14,27 @@ This task involved minimal troubleshooting as it was quite straight forward usin
 # Time and Resources
 Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here. In all, this task took around 30 minutes to complete as not much new code was really added since only adjustments were made.
 
+# Code Segments
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="navbar navbar-dark bg-dark shadow-sm">
+    <div class="container d-flex justify-content-between">
+      <a href="index.html" class="navbar-brand d-flex align-items-center">
+       
+        <strong>COVID-19 Dashboard</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  </body>
+  
+  
+</html>
 Main Contributor: Will
