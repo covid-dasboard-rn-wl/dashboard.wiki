@@ -26,22 +26,20 @@ This first code segment will show you how to create an entry bar, an empty canva
 `<input type="text" id="mysearch"><button onclick="goSearch()" id="btn">submit</button>
         <canvas id="mycanvas" width="600" height="110" style="border:0.5px solid darkgray; padding-left: 15px;"></canvas>`
 
-This next code segment will show you how to print data using a sequential search that goes through data of an onclick event from a button
-<h4 id="results"></h4>
-function goSearch() {
+This next code segment will show you how to print data using a sequential search that goes through a JSON file on an "onclick" event from a button
+
+`<h4 id="results"></h4>
+function goSearch() { 
         var myinput = document.getElementById("mysearch").value;
         var resultsdiv = document.getElementById("results");
-        var newstring = ""
-        
-        var c = document.getElementById("mycanvas");
-        var ctx = c.getContext("2d");
-        
+
         for (country=0; country < data.length; country++) {
             if (myinput == data[country].Combined_Key) {
-            document.getElementById("results").innerHTML = "In " + data[country].Admin2 + ", there are " + 
-            data[country].Recovered + " people recovered from COVID-19.";
-                break; 
-            } } } `
+                document.getElementById("results").innerHTML = "In " + data[country].Admin2 + ", there are " + 
+                data[country].Recovered + " people recovered from COVID-19.";
+                break;   
+            }  } }  
+    `
 
 This final segment shows how to use data from the JSON file to draw a rectangle on a canvas.
 `ctx.clearRect(0,0,1000,200);
