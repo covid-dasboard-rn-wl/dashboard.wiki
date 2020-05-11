@@ -26,8 +26,8 @@ This first code segment will show you how to create an entry bar, an empty canva
 `<input type="text" id="mysearch"><button onclick="goSearch()" id="btn">submit</button>
         <canvas id="mycanvas" width="600" height="110" style="border:0.5px solid darkgray; padding-left: 15px;"></canvas>`
 
-This next code segment will show you how to manipulate an innerHTML of an element using a sequential search that goes through data of an onclick event from a button
-`<h4 id="results"></h4>
+This next code segment will show you how to print data using a sequential search that goes through data of an onclick event from a button
+<h4 id="results"></h4>
 function goSearch() {
         var myinput = document.getElementById("mysearch").value;
         var resultsdiv = document.getElementById("results");
