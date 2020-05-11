@@ -1,8 +1,8 @@
 # Summary
 
-Today was an extremely productive day as I made many minor changes to our dashboard's homepage or index.html page. Firstly, today I finally got every CSS external style sheet working with each of our 3 pages onto our website. As of now, we have a home page, an about page, while the last page is still undecided, however we are likely to make it an informative page surrounding the basics and "History" behind COVID-19. These style sheets are extremely vital for the future of our project if we want to collaborate together to completely style our website in an organized manner. Next, I made minor changes to the leaflet map. During this work period, I began to play with many of the map's settings as I wanted to find a way to customize the tool-tip of the popup by changing its color. This would ensure that my webpage is a little more unified when we implement our color scheme. However, in the end, I was only able to find a minor change to the popup's color. Specifically, I changed the color of the bottom color of the popup using CSS to customize an HTML attribute. 
+Today was an extremely productive day as I made many minor changes to our dashboard's homepage or index.html page. Firstly, today I finally got every CSS external style sheet working with each of our 3 pages onto our website. As of now, we have a home page, an about page, while the last page is still undecided, however, we are likely to make it an informative page surrounding the basics and "History" behind COVID-19. These style sheets are extremely vital for the future of our project if we want to collaborate together to completely style our website in an organized manner. Next, I made minor changes to the leaflet map. During this work period, I began to play with many of the map's settings as I wanted to find a way to customize the tool-tip of the popup by changing its color. This would ensure that my webpage is a little more unified when we implement our color scheme. However, in the end, I was only able to find a minor change to the popup's color. Specifically, I changed the color of the bottom color of the popup using CSS. 
 
-Finally and most importantly, I was able to accomplish Milestone 4 or Milestone Manitoba which revolved around creating our first graph or set of data that is not a map. For our dashboard, I used a .JSON file of our April COVID data in order to essentially create a sequential search with a input box to search for a country's recovered cases that would display using rectangles on the Canvas. The code I made today is to act as the base and foundation of an important algorithm that may be used repeatedly in my website. In the end although, I focused only on getting the function working as I did not focus on styling anything yet. A clear next step for this process is to focus on making the canvas graph organized and unified with my web page's layout.
+Finally and most importantly, I was able to accomplish Milestone 4 or Milestone Manitoba which revolved around creating our first graph or set of data that is not a map. For our dashboard, I used a .JSON file of our April COVID data in order to essentially create a sequential search with an input box to search for a country's recovered cases that be displayed using rectangles from the Canvas tag. The code I made today is to act as the base and foundation of an important algorithm that may be used repeatedly on my website. In the end although, I focused only on getting the function working as I did not focus on styling anything yet. A clear next step for this process is to focus on making the canvas graph organized and unified with my web page's layout.
 
 # How
 
@@ -22,7 +22,7 @@ Today's task took about an hour. It was a little challenging at times as I neede
 
 # Code Segments
 
-
+`bhbbhbh`
 
 
 
