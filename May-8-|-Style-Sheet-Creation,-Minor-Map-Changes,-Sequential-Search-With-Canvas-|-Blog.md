@@ -30,15 +30,10 @@ This next code segment will show you how to print data using a sequential search
 
 
 `function goSearch() { var myinput = document.getElementById("mysearch").value;
-
         var resultsdiv = document.getElementById("results");
-
         for (country=0; country < data.length; country++) {
-
             if (myinput == data[country].Combined_Key) {
-
-                document.getElementById("results").innerHTML = "In " + data[country].Admin2 + ", there are " + 
-
+               document.getElementById("results").innerHTML = "In " + data[country].Admin2 + ", there are " + 
                 data[country].Recovered + " people recovered from COVID-19.";
                 break;   
             }  } }  
