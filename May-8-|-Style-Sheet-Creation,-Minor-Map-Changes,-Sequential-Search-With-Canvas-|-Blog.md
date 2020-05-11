@@ -34,7 +34,7 @@ function goSearch() {
         var newstring = ""
         
         var c = document.getElementById("mycanvas");
-        var ctx = c.getContext('2d');
+        var ctx = c.getContext("2d");
         
         for (country=0; country < data.length; country++) {
             if (myinput == data[country].Combined_Key) {
