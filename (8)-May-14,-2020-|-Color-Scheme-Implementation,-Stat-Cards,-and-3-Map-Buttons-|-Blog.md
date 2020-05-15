@@ -13,6 +13,8 @@ Due to the variety of things accomplished today, I will only be explaining the p
 
 # Final Product
 
+![](https://covid-dasboard-rn-wl.github.io/dashboard/images/colormap.png)
+
 # Time and Resources
 
 For this task, I used my previous knowledge on our convert.py file provided by Mr. Hoel, I used StackOverflow to find how to clear a leaflet marker, and I used W3 schools for creating the stat cards. Per time, this task took around 1 hour 35 minutes. It was especially tough to get all the formatting correct on the dashboard for the stat cards and for the color scheme. It took 5 minutes to adjust my sequential search code, it took 5 minutes to update the map layer, it took 25 minutes to change the color scheme, it took 30 minutes for the stat cards, and 30 minutes for the 3 added buttons below the map.
