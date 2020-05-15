@@ -21,10 +21,10 @@ For this task, I used my previous knowledge on our convert.py file provided by M
 
 This code segment will show how to create a button and the corresponding JS that will clear the map and print a few markers.
 
-`<button onclick="recover()" id="recover">recovered cases</button>`
-`<script>function recover() {`
-                `layergroup.clearLayers();`
-                `L.circle([64.9631,-19.0208],{color:'#c985ac',fillColor:'#c985ac',fillOpacity:0.5,radius:7085}).addTo(layergroup).bindPopup('Iceland : 1417')`
-                `L.circle([39.8283,-98.5795],{color:'#c985ac',fillColor:'#c985ac',fillOpacity:0.5,radius:1175000}).addTo(layergroup).bindPopup('United States: 235000')...</script>`
+<button onclick="recover()" id="recover">recovered cases</button>
+<script>function recover() {
+             layergroup.clearLayers();
+                L.circle([64.9631,-19.0208],{color:'#c985ac',fillColor:'#c985ac',fillOpacity:0.5,radius:7085}).addTo(layergroup).bindPopup('Iceland : 1417')
+               L.circle([39.8283,-98.5795],{color:'#c985ac',fillColor:'#c985ac',fillOpacity:0.5,radius:1175000}).addTo(layergroup).bindPopup('United States: 235000')...</script>
 
 ### Main Contributor: Rahul
