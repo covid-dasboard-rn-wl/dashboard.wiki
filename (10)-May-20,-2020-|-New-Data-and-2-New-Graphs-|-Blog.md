@@ -23,7 +23,7 @@ Here are the steps for the second graph which shows the top 9 countries for each
 
 # Final Product
 
-
+![](https://covid-dasboard-rn-wl.github.io/dashboard/)
 
 # Time and Resources
 
