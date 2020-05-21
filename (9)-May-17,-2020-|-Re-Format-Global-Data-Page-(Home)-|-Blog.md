@@ -8,7 +8,7 @@ This task involved immense amounts of troubleshooting with CSS in order to get t
 
 1. The first step to reformat this section of the page was to split the map section into 2 different <div>(s) using the flex CSS property. One section is for the map and 1 is for the control section.
 2. Next, I customized with CSS and added the 3 buttons used to change the data on the map. I specifically customized it according to the style of the website and the colors of the markers on the map.
-3.Then, I added 3 stat cards that show the world's leaders in each data category as a row on the control panel. This was done using the Math.max JS function that prints the highest integer of a dataset for confirmed, recoveries, and deaths.
+3. Then, I added 3 stat cards that show the world's leaders in each data category as a row on the control panel. This was done using the Math.max JS function that prints the highest integer of a dataset for confirmed, recoveries, and deaths.
 4. Finally, I placed my pre-existing sequential search into canvas, buttons, select option menu, and search bar at the bottom of the control section to the right of the map. Using CSS, I customized this to fit the style of the page. 
 
 # Final Product
