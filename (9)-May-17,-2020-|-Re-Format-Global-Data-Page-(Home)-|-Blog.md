@@ -21,7 +21,7 @@ For this task, it took quite a while to get the right proportions for each HTML 
 
 # Code Segments
 
-This code segment shows the CSS of splitting the map section into 2 even divs on the same row
+This code segment shows the CSS of splitting the map section into 2 different divs on the same row
 
 `#map {
     height: 675;
