@@ -21,33 +21,17 @@ For this task, it took quite a while to get the right proportions for each HTML 
 
 # Code Segments
 
-This code segment shows the CSS of splitting the control section into 3 separate sections for the 3 stat cards that sit horizontally on the same row.
+This code segment shows the CSS of splitting the map section into 2 even divs on the same row
 
-`.side2 {
-  -ms-flex: 32%; /* IE10 */
-  flex: 32%;
-  background-color: #021018;
+`#map {
+    height: 675;
+    -ms-flex: 60%; /* IE10 */
+    flex: 60%; 
 }
-// create the second side to be 2/3 of the section's length
-/* Main column */
-.main2 {   
-  -ms-flex: 68%; /* IE10 */
-  flex: 68%;
-  display: -ms-flexbox; /* IE10 */
-  display: flex;
-  -ms-flex-wrap: wrap; /* IE10 */
-  flex-wrap: wrap;
-}
-//place 2 divs inside the main2 section that are each 50% of the main2 section to create 3 even cards
-.middle2 {
-  -ms-flex: 50%; /* IE10 */
-  flex: 50%;
-}
-
-/* Main column */
-.right2 {   
-  -ms-flex: 50%; /* IE10 */
-  flex: 50%;
+#control {
+    -ms-flex: 35%; /* IE10 */
+    flex: 35%;
+    padding-left: 20px;
 }`
 
 This code segment shows an example of how the Math.max function works
