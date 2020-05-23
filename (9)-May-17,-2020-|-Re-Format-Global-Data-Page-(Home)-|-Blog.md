@@ -1,15 +1,15 @@
 # Summary
 
-Today I made a significant addition to the homepage (Global Data) of our website. Specifically, I split the map section of the page into 2 even halves. One side is used as the map while the second side I re-formatted as a "control panel" in order to add the sequential search canvas, the map buttons for each of the data categories, and I made room to implement a "stat card" section which displays the global leaders in confirmed, recovered, and deaths for COVID-19.  
+Today I made a significant addition to the homepage (Global Data) of our website that was completely focused on finalizing the layout of the webpage (CSS). Specifically, I split the map section of the page into 2 even halves. One side is used as the map while the second side I re-formatted as a "control panel" in order to add the sequential search, the canvas, the map buttons for each of the data categories, and room to implement a "stat card" section which displays the global leaders in confirmed, recovered, and deaths for COVID-19.  
 
-This task involved immense amounts of troubleshooting with CSS in order to get the perfect paddings, margins, and sizes of each HTML element in the control panel. I too made sure to color code much of the buttons and cards accordingly to their color in other instances on the webpage.
+This task involved immense amounts of troubleshooting with CSS in order to get the perfect proportions, paddings, margins, and sizes of each HTML element in the control panel. I too made sure to color code much of the buttons and cards accordingly to their style in other instances on the webpage.
 
 # How
 
-1. The first step to reformat this section of the page was to split the map section into 2 different <div>(s) using the flex CSS property. One section is for the map and 1 is for the control section.
-2. Next, I customized with CSS and added the 3 buttons used to change the data on the map. I specifically customized it according to the style of the website and the colors of the markers on the map.
-3. Then, I added 3 stat cards that show the world's leaders in each data category as a row on the control panel. This was done using the Math.max JS function that prints the highest integer of a dataset for confirmed, recoveries, and deaths.
-4. Finally, I placed my pre-existing sequential search into canvas, buttons, select option menu, and search bar at the bottom of the control section to the right of the map. Using CSS, I customized this to fit the style of the page. 
+1. The first step to reformat this section of the page was to split the map section into 2 different divs using the flex CSS property. One section is for the map and 1 is for the control section.
+2. Next, I customized with CSS and added the 3 buttons used to change the data on the map. I specifically customized it according to the style of the website and the colors of the associated markers on the map.
+3. Then, I added 3 stat cards that show the world's leaders in each data category as a row on the control panel. This was done using the Math.max JS function that prints the highest integer of a dataset for confirmed, recoveries, and deaths and the associated country.
+4. Finally, I placed my pre-existing sequential search along with the canvas that goes with the search, the submit button, the select option menu, and the search bar at the bottom of the control section to the right of the map. Using CSS, I customized this to fit the style of the page. 
 
 # Final Product
 
