@@ -18,18 +18,19 @@ Today I began the development of our third page, the Canadian Data page. I made 
 # Time and Resources
 This task was a long task and took a couple of hours however the finished result is beautiful and definitely worth it. I decided that I wanted to get as much done on my page as possible so the time spent was predicted.
 # Code Segments
+
 The code below is the changed index numbers for the data
 
-provs = []
-numdeaths = []
-for line in datarows:
-    templist = line.split(",")
-    prov = templist[2].lower()
-    country = templist[3].lower()
-    confirmed = templist[7]
-    deaths = templist[8]
-    recover = templist[9]
-    lat = templist[5]
-    lon = templist[6]
+`provs = []`
+`numdeaths = []`
+`for line in datarows:`
+    `templist = line.split(",")`
+    `prov = templist[2].lower()`
+    `country = templist[3].lower()`
+    `confirmed = templist[7]`
+    `deaths = templist[8]`
+    `recover = templist[9]`
+    `lat = templist[5]`
+    `lon = templist[6]`
 
 # Main contributor : Will
