@@ -9,7 +9,9 @@ This task involved minimal troubleshooting as it was quite straight forward usin
 * Upload it to your own file
 * Adjust as needed
 
+# Final Product
 
+![](https://covid-dasboard-rn-wl.github.io/dashboard/images/navigation.png)
 
 # Time and Resources
 Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here. In all, this task took around 30 minutes to complete as not much new code was really added since only adjustments were made.
@@ -37,4 +39,5 @@ Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used he
   
   
 </html>
-Main Contributor: Will
+
+### Main Contributor: Will
