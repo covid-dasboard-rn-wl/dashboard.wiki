@@ -14,6 +14,8 @@ Here are the steps to how I created the about page:
 
 # Final Product
 
+![](https://covid-dasboard-rn-wl.github.io/dashboard/images/about.png)
+
 # Time and Resources
 
 This task was extremely short since it involved little to no programming. The most complicated thing here was pasting an external link into text., however, all in all, this task took around 20 minutes. It took around 5 minutes for the top caption part, while the rest was used on the charitable organization side and the resources side.
@@ -24,4 +26,4 @@ This code segment shows how to use href to link an external website to text or t
 
 `<button class="ctrl"><a href="https://www.dailybread.ca/" target="_blank" id="donate">Food Bank</a></button>`
 
-### Main Contributor
+### Main Contributor: Rahul
