@@ -7,9 +7,12 @@ Today I added more content onto my Canadian page by adding a Time series graph a
 4. Repeat step 3 for deaths and recovered data
 5. Create buttons that call the functions created in steps 3 and 4 using onclick
 6. Format, format, format using CSS
+
 # Final Product
 
-## Time and Resources
+![](https://covid-dasboard-rn-wl.github.io/dashboard/images/canadagraph.png)
+
+# Time and Resources
 This task took a good amount of time but due to my past experiences in creating graphs using canvas and for loops, this task proved to be quite "elementary",
 #Code Segments
 Below is an example code of the Leaders graph. To create the buttons simply copy and paste and make minor edits.
