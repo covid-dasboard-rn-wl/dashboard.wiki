@@ -26,19 +26,19 @@ As per resources, I used previous lessons taught through Gameof5 to assist in my
 
 This code segment shows the full for loop and if statement I used for this graph.
 
-`var c = document.getElementById("mycanvas2");
-        var ctx = c.getContext('2d');
-        var y = 10;
-        for (province=0; province<data.length; province++){
-            if (data[province]["Country_Region"] == "Canada") {
-                ctx.fillStyle = "red";
-                ctx.fillRect(10,y, data[province]["Confirmed"]/90,50);
-                ctx.fillStyle = "black";
-                ctx.font = "10pt Times";
-                ctx.fillText(data[province]['Province_State'] + " " + data[province]["Confirmed"], data[province]["Confirmed"]/90 + 15,y+28);
-                var y = y+60
+`var c = document.getElementById("mycanvas2");`
+        `var ctx = c.getContext('2d');`
+        `var y = 10;`
+        `for (province=0; province<data.length; province++){`
+            `if (data[province]["Country_Region"] == "Canada") {`
+                `ctx.fillStyle = "red";`
+                `ctx.fillRect(10,y, data[province]["Confirmed"]/90,50);`
+                `ctx.fillStyle = "black";`
+                `ctx.font = "10pt Times";`
+                `ctx.fillText(data[province]['Province_State'] + " " + data[province]["Confirmed"], data[province]["Confirmed"]/90 + 15,y+28);`
+                `var y = y+60`
             
-            }
-        }`
+            `}`
+        `}`
 
 ### Main Contributor:  Rahul
