@@ -1,43 +1,35 @@
 # Summary
-Today was our second milestone (MS-2) with a focus on navigation and creating a multiple page dashboard.
 
-This task involved minimal troubleshooting as it was quite straight forward using Mr. Hoel's lesson. 
+Today was our second milestone (MS-2) with a focus on navigation and creating multiple pages in our dashboard. We plan to create 2 data-oriented pages while we would like to create 1 page in which is more brief and concise. Specifically, we would like 1 page to have global data and display maps and graphs relating to confirmed, recoveries, and deaths according to global cases, while in the next data-oriented page, I would like to have a Canadian data page. As per the final page, I intend for it to be about the page. It will provide a brief summary of the website while it is able to provide the resources used for the creation of the page and some charitable organizations as a way that the audience can help others in a time of crisis.
+
+When creating the navigation bar, it introduced several new styles that I look forward to continuing to use throughout the 3 page dashboard. To be specific for much of the style shown on the navigation bar, I used an imported Bootstrap link. 
 
 # How
-* Find a Nav bar from the internet
-* Read over the code and understand it
-* Upload it to your own file
-* Adjust as needed
+
+To create the navigation bar, here are the steps.
+1. In the head section of your code, paste the link of an imported Bootstrap in which matches the intended style of the website at the top of the document
+2. As you read over and understand the code, you can start to place in your own links, titles, and the onto the dashboard.
+3. Using CSS and HTML, put an image onto the navigation bar and make it small enough to fit on the bar to the right proportions while still being able to visible and noticeable to the audience.
+4. Make any final CSS adjustments to the code in order to fiddle around with it to customize it to perfection.
 
 # Final Product
 
 ![](https://covid-dasboard-rn-wl.github.io/dashboard/images/navigation.png)
 
 # Time and Resources
-Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here. In all, this task took around 30 minutes to complete as not much new code was really added since only adjustments were made.
+Again, only Gameof5 and Mr. Hoel's in-class lesson was the only resource used here. In all, this task took around 30 minutes to complete as not much new code was really added since only adjustments were made to the pre-existing bootstrap code that was provided.
 
 # Code Segments
 
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="navbar navbar-dark bg-dark shadow-sm">
-    <div class="container d-flex justify-content-between">
-      <a href="index.html" class="navbar-brand d-flex align-items-center">
-       
-        <strong>COVID-19 Dashboard</strong>
-      </a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-    </div>
-  </div>
-</header>
+This code segment displays some of the built-in Bootstrap styles that were added to the navigation bar along with our links to our own 3 pages.
 
-  </body>
-  
-  
-</html>
+`div class="col-sm-4 offset-md-1 py-4">`
+          `<h4 class="text-muted">Pages</h4>`
+          `<ul class="list-unstyled">`
+            `<li><a href="index.html" class="text-muted">Global Data</a></li>`
+            `<li><a href="about.html" class="text-muted">About</a></li>`
+            `<li><a href="page3.html" class="text-muted">Canadian Data</a></li>`
+          `</ul>`
+        `</div>`
 
 ### Main Contributor: Will
