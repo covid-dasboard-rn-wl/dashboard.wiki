@@ -12,11 +12,11 @@ The main reason why the color scheme changed was that we wanted to experiment, e
 
 ### What
 
-Next, as a partnership, we decided to create a choropleth map on the Canadian data page. Utilizing Mr. Hoel's tutorial, we were able to create a map for each different data type such as confirmed, recoveries, and deaths.
+Next, as a partnership, we decided to create a choropleth map on the Canadian data page. Utilizing Mr. Hoel's tutorial, we were able to create a map for each different data type such as confirmed, recoveries, and deaths only for Canadian data. A choropleth map allows the user to view data on a map through the basic shading of GEOJSON polygons with customizable and stylistic features. On our dashboard, these maps are activated with the click up a button
 
 ### Why
 
-better at displaying information for specified areas
+Aside from due to this skill being provided to us by Mr. Hoel, this method of communicating data had its own strengths which caused us to use it. Primarily, we thought a shaded choropleth map would be extremely effective in displaying visual information on a specific region. Specifically, it is able to obtain a better user interface in which data is clearly presented and color-coded on a map as opposed to as a little dot in the center of the province. Finally, this map format was a good way to vary the presentation method throughout the website as we felt it may have gotten a little repetitive to only display the map using Leaflet circle markets.
 
 # Color Scheme
 
