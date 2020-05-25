@@ -14,7 +14,7 @@ The steps to create this Canadian based data graph were to:
 
 # Final Product
 
-
+![](https://covid-dasboard-rn-wl.github.io/dashboard/images/provsgraph.png)
 
 # Time and Resources
 
