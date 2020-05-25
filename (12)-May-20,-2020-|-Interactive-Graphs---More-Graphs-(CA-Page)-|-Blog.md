@@ -14,7 +14,7 @@ This task took a good amount of time but due to my past experiences in creating 
 #Code Segments
 Below is an example code of the Leaders graph. To create the buttons simply copy and paste and make minor edits.
 
-`     
+ 
         var c = document.getElementById("mycanvas3");
         var ctx = c.getContext('2d');
         ctx.clearRect(0,0,600,600);
@@ -32,4 +32,3 @@ Below is an example code of the Leaders graph. To create the buttons simply copy
         }
           }
 
-`
