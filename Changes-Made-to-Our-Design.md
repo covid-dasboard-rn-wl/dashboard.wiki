@@ -37,3 +37,13 @@ Next, as a quite significant change to our dashboard along the way, we decided t
 ### Why
 
 Mainly, our dashboard underwent this change due to our need as a differentiating aspect of our website. Prior to this, our website had quite generic data and graphics relative to the rest of the dashboards. The dashboard obtained a few graphs along with the substantial Leaflet map with markets. This graph however, allowed me to view the same type of data in a different way from a new perspective on the world's situation with COVID-19. For the audience, it provides a surprising graphic that engages them in the topic. Although the graph is stagnant, I thought it was a creative addition to the dashboard used to enhance the user's experience through providing them with more data, information, and facts on both the global and Canadian page.
+
+# Map Control Panel
+
+### What
+
+For the last significant change to our dashboard, Will and I reformatted our homepage or Global data page into creating a more organized and neat "control" panel allowing the user to easily navigate through the map utilizing the various controls found to the right of the map in a small division (div). This newly added control panel obtains the 3 color-coded buttons used to switch the data displayed onto the map, 3 useful data cards displaying the highest country in deaths, recoveries, and confirmed cases, as well as the sequential search bar which is accompanied by its select option menu and canvas. Previously, we had planned for most of these elements, such as the buttons and the canvas search to be placed under the map, however, now we found a way to more effectively make use of the screen space into creating a more organized and coherent webpage.
+
+### Why
+
+Simply, this change allowed for the user to easily navigate through a neat and extremely organized webpage. As a partnership, we thought it was important to create this "control panel" since it would be an extremely powerful and useful tool for the user to control their own experience using interactive programming functions and buttons. In comparison to before the panel's implementation, the webpage would have been harder to operate and navigate through given a collection of disconnected buttons, select option menus, and canvas tags. However, now, the panel is able to coherently control the graph as it seems each function and program is working together as a collective and related set of buttons, search bars, and select option menus.
