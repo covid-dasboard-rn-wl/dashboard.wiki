@@ -16,7 +16,8 @@ Today I began the development of our third page, the Canadian Data page. I made 
 This task was a long task and took a couple of hours however the finished result is beautiful and definitely worth it. I decided that I wanted to get as much done on my page as possible so the time spent was predicted.
 # Code Segments
 The code below is the changed index numbers for the data
-`provs = []
+
+provs = []
 numdeaths = []
 for line in datarows:
     templist = line.split(",")
@@ -26,4 +27,4 @@ for line in datarows:
     deaths = templist[8]
     recover = templist[9]
     lat = templist[5]
-    lon = templist[6]`
+    lon = templist[6]
