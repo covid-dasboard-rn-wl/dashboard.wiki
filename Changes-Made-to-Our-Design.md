@@ -6,7 +6,7 @@ The first unexpected change that we made as a partnership was that we explored w
 
 ### Why
 
-The main reason why the color scheme changed was that we wanted to experiment, explore, and maximize the Leaflet mapping library. We quickly realized the potential of changing the base layer of the map as a way to differentiate ourselves from many of the other dashboards at the same time as creating a unique dashboard. As a result, we changed the base map layer. This enabled and forced us to change the entire color scheme of the website into a dark, cool, and unique color scheme.
+The main reason why the color scheme changed was that we wanted to experiment, explore, and maximize the Leaflet mapping library. We quickly realized the potential of changing the base layer of the map as a way to more effectively communicate data, information, and facts at the same time in a creative and unique dashboard. As a result, we changed the base map layer. This enabled and forced us to change the entire color scheme of the website into a dark, cool, and unique color scheme.
 
 # Chloropleth Map
 
@@ -27,3 +27,13 @@ Previously, prior to beginning our actual coding using HTML, CSS, and JS, as par
 ### Why
 
 The reasoning behind this decision had to do with practicality and the actual logistics of a dashboard at this level. Firstly, as partners, we most importantly realized the immense challenge of creating this "tab" design as intended. We saw that it would be extremely challenging to change the entire content on a page with one click of a button without using a navigation bar which would inevitably access a different external page. Additionally, as a requirement or goal as a 3-page website for us, we figured that if we loaded all information onto one well-organized page, my final product would not be balanced at all. This would leave us undecided on a third page to our website which would most likely obtain minimal programming. Thus, in all we thought it was a significantly better decision to spread out all information and programming topics across 2-3 pages as opposed to 1.
+
+# Time Series Graph
+
+### What
+
+Next, as a quite significant change to our dashboard along the way, we decided to add a "time-series graph" as a way to express both global and Canadian confirmed cases through time every 4 days. Using the canvas tag, a for loop, and an externally downloaded JSON file from GitHub, we were able to communicate an abundance of data in a new and unique way that both of us had not previously thought of before starting to build the dashboard.
+
+### Why
+
+Mainly, our dashboard underwent this change due to our need as a differentiating aspect of our website. Prior to this, our website had quite generic data and graphics relative to the rest of the dashboards. The dashboard obtained a few graphs along with the substantial Leaflet map with markets. This graph however, allowed me to view the same type of data in a different way from a new perspective on the world's situation with COVID-19. For the audience, it provides a surprising graphic that engages them in the topic. Although the graph is stagnant, I thought it was a creative addition to the dashboard used to enhance the user's experience through providing them with more data, information, and facts on both the global and Canadian page.
